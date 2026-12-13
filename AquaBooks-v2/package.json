@@ -1,0 +1,16 @@
+{
+  "name": "aquabooks",
+  "version": "1.0.0",
+  "description": "Aqua Books",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.13"
+  }
+}
